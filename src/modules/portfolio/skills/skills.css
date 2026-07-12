@@ -1,0 +1,59 @@
+:host {
+    display: block;
+    background: var(--navy-800);
+}
+
+.skills {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    scroll-margin-top: 80px;
+}
+
+.section-label {
+    color: var(--gold-500);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0 0 2.5rem;
+    color: var(--text-light);
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.category-card {
+    background: var(--navy-700);
+    border: 1px solid var(--navy-600);
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+.category-card h3 {
+    margin: 0 0 1rem;
+    font-size: 1.05rem;
+    color: var(--gold-400);
+}
+
+.pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.pill {
+    background: var(--navy-600);
+    color: var(--text-light);
+    padding: 0.35rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}

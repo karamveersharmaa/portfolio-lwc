@@ -1,0 +1,15 @@
+:host {
+    display: block;
+}
+
+.site-footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--navy-700);
+}
+
+.site-footer p {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin: 0;
+}

@@ -1,0 +1,22 @@
+<template>
+    <header class="site-header">
+        <a href="#" class="logo" onclick={handleLogoClick}>KS<span class="dot">.</span></a>
+
+        <button class="menu-toggle" onclick={toggleMenu} aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class={menuClass}>
+            <template for:each={navItems} for:item="item">
+                <a
+                    key={item.id}
+                    href="#"
+                    data-target={item.id}
+                    onclick={handleNavClick}
+                >{item.label}</a>
+            </template>
+        </nav>
+    </header>
+</template>

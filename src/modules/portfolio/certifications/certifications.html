@@ -1,0 +1,15 @@
+<template>
+    <section class="certifications">
+        <p class="section-label">Certifications</p>
+        <h2>Certified on</h2>
+
+        <div class="cert-grid">
+            <template for:each={certifications} for:item="cert">
+                <div key={cert.id} class="cert-card">
+                    <div class="badge">{cert.initials}</div>
+                    <p class="cert-name">{cert.name}</p>
+                </div>
+            </template>
+        </div>
+    </section>
+</template>

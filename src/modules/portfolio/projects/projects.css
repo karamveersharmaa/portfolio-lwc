@@ -1,0 +1,74 @@
+:host {
+    display: block;
+    background: var(--navy-800);
+}
+
+.projects {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 5rem 2rem;
+    scroll-margin-top: 80px;
+}
+
+.section-label {
+    color: var(--gold-500);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+    margin: 0 0 2.5rem;
+    color: var(--text-light);
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.project-card {
+    display: block;
+    background: var(--navy-700);
+    border: 1px solid var(--navy-600);
+    border-radius: 10px;
+    padding: 1.75rem;
+    text-decoration: none;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--gold-500);
+}
+
+.project-card h3 {
+    color: var(--text-light);
+    font-size: 1.15rem;
+    margin: 0 0 0.75rem;
+}
+
+.project-card p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+    line-height: 1.6;
+    margin: 0 0 1rem;
+}
+
+.tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
+.tag {
+    font-size: 0.75rem;
+    color: var(--gold-400);
+    border: 1px solid var(--navy-600);
+    padding: 0.2rem 0.6rem;
+    border-radius: 20px;
+}

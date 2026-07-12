@@ -1,0 +1,20 @@
+<template>
+    <section class="projects">
+        <p class="section-label">Projects</p>
+        <h2>Selected work</h2>
+
+        <div class="project-grid">
+            <template for:each={projects} for:item="proj">
+                <a key={proj.id} href={proj.link} class="project-card">
+                    <h3>{proj.title}</h3>
+                    <p>{proj.description}</p>
+                    <div class="tag-row">
+                        <template for:each={proj.tags} for:item="tag">
+                            <span key={tag} class="tag">{tag}</span>
+                        </template>
+                    </div>
+                </a>
+            </template>
+        </div>
+    </section>
+</template>
