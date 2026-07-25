@@ -5,16 +5,31 @@
 
         <div class="project-grid">
             <template for:each={projects} for:item="proj">
-                <a key={proj.id} href={proj.link} class="project-card">
+                <div key={proj.id} class="project-card">
                     <h3>{proj.title}</h3>
+                    <p class="role-label"><strong>{proj.role}</strong></p>
                     <p>{proj.description}</p>
                     <div class="tag-row">
                         <template for:each={proj.tags} for:item="tag">
                             <span key={tag} class="tag">{tag}</span>
                         </template>
                     </div>
-                </a>
+                    <button type="button" class="see-more-btn" data-id={proj.id} onclick={openProjectDetails}>
+                        See more
+                    </button>
+                </div>
             </template>
         </div>
+
+        <template if:true={isModalOpen}>
+            <div class="modal-backdrop" onclick={closeModal}>
+                <div class="modal-card" role="dialog" aria-modal="true" onclick={stopPropagation}>
+                    <button type="button" class="modal-close" aria-label="Close" onclick={closeModal}>×</button>
+                    <h3>{selectedProject.title}</h3>
+                    <p class="role-label"><strong>{selectedProject.role}</strong></p>
+                    <div class="modal-description">{selectedProject.fullDescription}</div>
+                </div>
+            </div>
+        </template>
     </section>
 </template>
