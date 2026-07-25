@@ -5,17 +5,22 @@ export default class Skills extends LightningElement {
         {
             id: 'core',
             title: 'Salesforce Core',
-            skills: ['Apex', 'Lightning Web Components', 'Flow', 'SOQL / SOSL', 'Triggers', 'Aura']
+            skills: ['Apex', 'Lightning Web Components', 'Integration', 'SOQL / SOSL', 'Triggers', 'Aura']
         },
         {
-            id: 'specialized',
-            title: 'Specialized',
-            skills: ['OmniStudio', 'Salesforce AI / Einstein', 'Experience Cloud', 'Integrations & REST APIs']
+            id: 'clouds',
+            title: 'Other Clouds',
+            skills: ['Sales Cloud', 'OmniStudio', 'Experience Cloud', 'Service Cloud', 'Health Cloud', 'Field Service Lightning']
         },
         {
-            id: 'growing',
-            title: 'Growing Into',
-            skills: ['JavaScript (ES6+)', 'React', 'Flutter', 'Node.js']
+            id: 'development tools',
+            title: 'Development Tools',
+            skills: ['Copado', 'Azure DevOps', 'Change Sets', 'Salesforce CLI', 'VS Code', 'Git']
+        },
+        {
+            id: 'exploring',
+            title: 'Exploring Clouds',
+            skills: ['Salesforce CPQ', 'Revenue Cloud']
         }
     ];
 }
